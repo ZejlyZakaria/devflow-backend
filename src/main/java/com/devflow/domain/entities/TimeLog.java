@@ -1,9 +1,11 @@
 package com.devflow.domain.entities;
 
 import jakarta.persistence.*;
+import lombok.Data;
 
 import java.time.LocalDateTime;
 
+@Data
 @Entity
 @Table(name = "time_logs")
 public class TimeLog {

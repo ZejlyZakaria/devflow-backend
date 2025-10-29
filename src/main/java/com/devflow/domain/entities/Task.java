@@ -3,10 +3,12 @@ package com.devflow.domain.entities;
 import com.devflow.domain.enums.Priority;
 import com.devflow.domain.enums.TaskStatus;
 import jakarta.persistence.*;
+import lombok.Data;
 
 import java.time.LocalDateTime;
 import java.util.List;
 
+@Data
 @Entity
 @Table(name = "tasks")
 public class Task {

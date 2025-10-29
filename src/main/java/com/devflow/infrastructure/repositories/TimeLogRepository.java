@@ -14,4 +14,8 @@ public interface TimeLogRepository extends JpaRepository<TimeLog, Long> {
     @Query("SELECT SUM(tl.durationMinutes) FROM TimeLog tl WHERE tl.task.id = :taskId")
     Integer sumDurationByTaskId(Long taskId);
 
+    List<TimeLog> findByUserIdAndEndTimeIsNull(Long userId);
+
+    List<TimeLog> findByUserIdOrderByStartTimeDesc(Long userId);
+
 }
